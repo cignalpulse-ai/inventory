@@ -8,6 +8,7 @@ import {
   ClipboardList,
   FileSpreadsheet,
   PackagePlus,
+  ReceiptText,
   LogIn,
   LogOut,
   Menu,
@@ -65,6 +66,7 @@ export function Navbar() {
   const inventoryLinks = [
     { href: '/', label: 'Inventory & Add Stock', icon: PackagePlus },
     { href: '/requisitions', label: 'Requisitions & Usage', icon: ClipboardList },
+    { href: '/cheques', label: 'Cheques', icon: ReceiptText },
     { href: '/reports', label: 'Reports', icon: FileSpreadsheet },
   ];
 
